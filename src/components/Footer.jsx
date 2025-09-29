@@ -29,21 +29,8 @@ const Footer = () => {
           }}
         >
           <Typography variant="body2">
-            {"\u00A9"} {currentYear} Aparna Sudarsan.
+            {"\u00A9"} {currentYear} Aparna Sudarsan
           </Typography>
-          <Box sx={{ display: 'flex', alignItems: 'center' }}>
-            <Typography variant="body2" component="span">
-              Made with
-            </Typography>
-            <Favorite
-              fontSize="small"
-              sx={{ mx: 0.5, color: theme.palette.error.main }}
-              aria-label="love"
-            />
-            <Typography variant="body2" component="span">
-              and React
-            </Typography>
-          </Box>
           <Typography variant="body2">
             | Full-Stack Developer
           </Typography>
