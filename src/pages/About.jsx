@@ -42,13 +42,24 @@ const About = () => {
     },
   ];
 
-  const handleDownloadResume = useCallback(() => {
-    window.open(
-      "/images/Resume - Luminar Technolab  Full Stack Developer Intern.jpg",
-      "_blank",
-      "noopener,noreferrer"
-    );
-  }, []);
+  const ResumeSection = () => (
+  <section>
+    <h2>My Resume</h2>
+    <a
+      href="https://portfolio-ruddy-seven-44.vercel.app/images/Resume%20-%20Luminar%20Technolab%20%C2%A0Full%20Stack%20Developer%20Intern.jpg"
+      target="_blank"
+      rel="noopener noreferrer"
+      download="AparnaSudarsan_Resume.jpg"
+    >
+      <img
+        src="https://portfolio-ruddy-seven-44.vercel.app/images/Resume%20-%20Luminar%20Technolab%20%C2%A0Full%20Stack%20Developer%20Intern.jpg"
+        alt="Resume of Aparna Sudarsan - Luminar Technolab Full Stack Developer Intern"
+        style={{ maxWidth: "100%", height: "auto", cursor: 'pointer' }}
+        loading="lazy"
+      />
+    </a>
+  </section>
+);
 
   return (
     <Container maxWidth="lg" sx={{ py: 8 }}>
